@@ -11,6 +11,7 @@ This version is a work-in-progress, so you may notice bugs, glitches, or balance
 2. Main Menu:
    - **Enter** → Start Match
    - **Esc** → Quit
+   - **Shop** → Kits Shop! We will talk about this later.
 
 ---
 
@@ -35,6 +36,7 @@ This version is a work-in-progress, so you may notice bugs, glitches, or balance
 - Match time: 90 seconds
   - 45 seconds = Half Time (teams reset)
   - 90 seconds = Full Time (game ends)
+  - Earn coins
 
 - **Scoring**
   - Put the ball inside the opponent’s goal area to score.
@@ -48,6 +50,8 @@ This version is a work-in-progress, so you may notice bugs, glitches, or balance
 - Blue Team = You (only the closest player to the ball).
 - Red Team = AI controlled.
 - Goalkeepers are AI only.
+- ## Shop
+- Earn coins to get kits such as Barcelona, Real Madrid, Manchester City, and more.
 
 ---
 
